@@ -1,0 +1,28 @@
+{
+  "season": 0,
+  "tournament_idx": 0,
+  "user_team_name": "Team Vitality",
+  "ratings": {
+    "Team Vitality": 1192,
+    "Team Spirit": 1200,
+    "Falcons": 1200,
+    "Natus Vincere": 1200,
+    "MOUZ": 1200,
+    "FURIA": 1200,
+    "PARIVISION": 1200,
+    "The MongolZ": 1200,
+    "FaZe Clan": 1200,
+    "FUT": 1200,
+    "G2": 1200,
+    "Astralis": 1200,
+    "Aurora": 1200,
+    "HEROIC": 1200,
+    "B8": 1208,
+    "GamerLegion": 1200,
+    "NRG": 1200,
+    "Legacy": 1200,
+    "3DMAX": 1200,
+    "paiN": 1200
+  },
+  "tournaments_results": []
+}
